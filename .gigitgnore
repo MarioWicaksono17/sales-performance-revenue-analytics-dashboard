@@ -1,0 +1,15 @@
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Power BI Temporary / Cache
+*.pbix.cache
+
+# Environment / Credential Files
+.env
+.env.*
+
+# Backup / Temporary Files
+*.bak
+*.tmp
+*.log
