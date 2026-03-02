@@ -142,7 +142,7 @@ sales-performance-revenue-analytics-dashboard/
 
 ### Detailed Analysis Page
 
-![Dashboard Detail](assets/dashboard_detailed_view.png)
+![Dashboard Detail](assets/dashboard_detail_view.png)
 
 ---
 
