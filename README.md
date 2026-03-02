@@ -138,11 +138,15 @@ sales-performance-revenue-analytics-dashboard/
 
 ### Overview Page
 
-![Dashboard Overview](assets/dashboard_overview.png)
+<p align="center">
+  <img src="assets/dashboard_overview.png" width="900">
+</p>
 
 ### Detailed Analysis Page
 
-![Dashboard Detail](assets/dashboard_detail_view.png)
+<p align="center">
+  <img src="assets/dashboard_detail_view.png" width="900">
+</p>
 
 ---
 
